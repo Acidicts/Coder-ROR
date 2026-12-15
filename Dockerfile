@@ -84,7 +84,7 @@ RUN cd /tmp && \
 ENV PATH="./bin:$PATH"
 
 # Install global npm packages as root to avoid permission issues
-RUN npm install -g "opencode-ai"
+RUN npm install -g "command-code@latest"
 
 # Smoke test — validation
 RUN rails --version && \
